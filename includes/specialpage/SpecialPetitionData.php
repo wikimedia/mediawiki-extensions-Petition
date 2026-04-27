@@ -4,7 +4,12 @@ use MediaWiki\MediaWikiServices;
 
 class SpecialPetitionData extends SpecialPage {
 	public function __construct() {
-		parent::__construct( 'PetitionData', 'view-petition-data' );
+		parent::__construct( 'PetitionData' );
+	}
+
+	/** @inheritDoc */
+	public function getRestriction(): string {
+		return 'view-petition-data';
 	}
 
 	public function execute( $par ) {
