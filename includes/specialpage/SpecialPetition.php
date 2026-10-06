@@ -43,7 +43,7 @@ class SpecialPetition extends IncludableSpecialPage {
 
 		$countries = self::getCountryArray( $this->getLanguage()->getCode() );
 		$form = self::defineForm( $petitionName, $source, $countries );
-		$form->setSubmitCallback( [ $this, 'petitionSubmit' ] );
+		$form->setSubmitCallback( $this->petitionSubmit( ... ) );
 
 		$form->prepareForm();
 
