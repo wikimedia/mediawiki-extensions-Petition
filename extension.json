@@ -51,8 +51,7 @@
 	"ResourceModules": {
 		"ext.Petition": {
 			"scripts": "resources/ext.petition.js",
-			"styles": "resources/ext.petition.css",
-			"dependencies": "mediawiki.ui"
+			"styles": "resources/ext.petition.css"
 		}
 	},
 	"ResourceFileModulePaths": {
