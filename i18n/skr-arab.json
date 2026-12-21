@@ -1,0 +1,29 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"petition": "درخواست تے دستخط کرو",
+	"petition-desc": "دستخط جمع کرݨ کیتے [[Special:Petition|شامل تھیوݨ آلا صفحہ]] شامل کریندے، اتے مجاز ورتن آلیاں کیتے [[Special:PetitionData|دستخط ڈاؤن لوڈ کرو]] CSV فائل دے طور تے",
+	"petition-form-name": "ناں",
+	"petition-form-email": "ای میل پتہ",
+	"petition-form-country": "ملک",
+	"petition-form-message": "ذاتی پیغام (اختیاری)",
+	"petition-form-share": "ایہ خانہ نشان کرو جے اساں تہاݙا ناں، ملک اتے ذاتی پیغام عوامی طور تے ݙکھا سڳوں، اتے تہاݙا ذاتی پیغام [//creativecommons.org/publicdomain/zero/1.0/ CC0 لائسنس] ہیٹھ جاری کر سڳوں",
+	"petition-form-privacy": "وکیمیڈیا فاؤنڈیشن ایہ ای میل پتہ ورت سڳدی ہے تہاکوں ݙسݨ کیتے جو ایہ مہم کیویں چلدی پئی ہے یا تہاکوں ٻیاں مہماں بارے ݙسݨ کیتے۔ اساں کݙاہیں تہاݙی معلومات ٻیاں کوں کائنی ویچسوں یا اینکوں تشہیر کیتے کائنی ورتیسوں۔ اساں تہاݙی رازداری دی قدر کریندے ہیں، تے جیہڑی معلومات تساں اتھاں جمع کریندے ہو اوہ ساݙی [[wikimedia:Privacy Policy|رازداری پالیسی]] دے تحت ہے۔",
+	"petition-num-signatures": "$1 {{PLURAL:$1|بندے نے|لوکاں نے}} پہلے دستخط کر ݙتے ہن",
+	"petition-form-submit": "دستخط کرو",
+	"petition-form-required": "ایہ خانہ لوڑ ہے",
+	"petition-form-blocked": "تساں ایں درخواست تے دستخط کائنی کر سڳدے کیوں جو تساں فی الحال روکے ہوئے ہو۔",
+	"petition-done": "شکریہ۔ تہاݙا دستخط شامل تھی ڳیا ہے۔",
+	"petitiondata": "درخواست ڈیٹا ڈاؤن لوڈ",
+	"petition-data-intro": "اتھاں تساں درخواست دے دستخط CSV فائل دے طور تے ڈاؤن لوڈ کر سڳدے ہو۔ نوٹ کرو جو ایندے وچ نجی معلومات ہن جیویں ای میل پتے اتے IP پتے، لہٰذا مہربانی کر تے اینکوں عوامی طور تے ونڈݨ وچ احتیاط کرو۔",
+	"petition-data-download": "CSV ڈاؤن لوڈ کرو",
+	"action-view-petition-data": "عرضی ڈیٹا ݙیکھو",
+	"right-view-petition-data": "درخواست دا ڈیٹا ویکھو",
+	"group-petitiondata": "درخواست دے اعداد و شمار ݙیکھݨ آلے",
+	"log-name-petition": "درخواست دستخط لاگ",
+	"log-description-petition": "درخواستاں دے دستخطاں دا کھوج رکھیندا ہے۔",
+	"logentry-petition-sign": "$1 درخواست \"$4\" تے {{GENDER:$2|دستخط کیتے}}"
+}
